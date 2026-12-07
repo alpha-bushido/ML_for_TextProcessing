@@ -1,3 +1,5 @@
 gradio 
 joblib
 scikit-learn
+torch
+sentence-transformers
